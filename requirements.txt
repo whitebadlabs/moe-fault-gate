@@ -1,0 +1,8 @@
+# GPU scoring needs a vLLM build that has SamplingParams.prompt_logprob_token_ids
+# and LLM.apply_model. The published results used the nightly
+# 0.35.0rc1.dev879+g926d5b192 (and dev910+g807e9d0be for the H100 re-check)
+# with torch 2.14.0+cu130. Install a nightly at or after that commit.
+vllm
+numpy
+pytest
+# The CPU tests need only numpy, pytest and torch (for tests/test_faults.py).
